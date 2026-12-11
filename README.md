@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛒 ShopEase — Full-Stack E-Commerce Application
 
 A complete e-commerce platform built with **Spring Boot** (backend) and **Vanilla HTML/CSS/JS** (frontend), running on separate ports.
@@ -185,3 +186,6 @@ Frontend starts on **http://localhost:3000**
 ---
 
 *Built as a learning project — focus on Spring Boot + Hibernate concepts*
+=======
+# ecommerce-microservices-platform
+>>>>>>> 560dab9a98b9aa8984b4f7fef66a98418e91e951
